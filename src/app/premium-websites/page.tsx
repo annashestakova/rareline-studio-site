@@ -1,0 +1,68 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { PageHero } from "@/components/PageHero";
+import { SectionHeading } from "@/components/SectionHeading";
+
+export const metadata: Metadata = {
+  title: "Premium websites",
+  description:
+    "Флагман Rareline Studio: дорогие многостраничные сайты под ключ для бизнеса, которому нужен product-level digital-образ.",
+  alternates: { canonical: "/premium-websites" },
+};
+
+const outcomes = [
+  "дорогой и целостный визуальный язык",
+  "архитектура страниц под услуги, кейсы и SEO",
+  "сильные CTA и фильтры лидов",
+  "запас по росту: AI, блог, новые посадочные",
+];
+
+export default function PremiumWebsitesPage() {
+  return (
+    <main>
+      <PageHero
+        eyebrow="Флагман"
+        title="Premium website — основной продукт, который должен приносить максимум денег"
+        description="Это не просто сайт на заказ. Это дорогой digital-продукт для бизнеса, которому нужно выглядеть сильнее рынка, поднимать доверие и продавать без ощущения дешёвого шаблона."
+        aside={
+          <>
+            <p className="eyebrow">Кому подходит</p>
+            <h3>Бизнесу, который готов инвестировать в образ, структуру и рост</h3>
+            <p>Оптимален, когда сайт должен жить дольше одного запуска и быть базой для SEO, контента и новых функций.</p>
+          </>
+        }
+      />
+
+      <section>
+        <SectionHeading
+          eyebrow="Результат"
+          title="Что именно получает клиент"
+          description="Сайт должен решать коммерческую задачу: объяснить цену, усилить доверие и не заставлять вас продавать проект вручную в каждом сообщении."
+        />
+        <div className="metrics-grid">
+          {outcomes.map((item) => (
+            <article className="story-card" key={item}>
+              <h3>{item}</h3>
+              <p>Это входит в продуктовую логику флагманского сайта и усиливает средний чек клиента.</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section>
+        <div className="page-cta">
+          <p className="eyebrow">Следующий шаг</p>
+          <h2>Если нужен не просто сайт, а актив для роста, начинаем с Strategy Assistant.</h2>
+          <div className="hero-actions">
+            <Link className="button button-signal" href="/brief">
+              Подобрать пакет
+            </Link>
+            <Link className="button button-ghost" href="/pricing">
+              Сравнить уровни
+            </Link>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
