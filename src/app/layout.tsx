@@ -1,21 +1,8 @@
 import type { Metadata } from "next";
-import { Manrope, Syne } from "next/font/google";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { brand } from "@/data/site";
 import "./globals.css";
-
-const sans = Manrope({
-  subsets: ["cyrillic", "latin"],
-  variable: "--font-sans",
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const display = Syne({
-  subsets: ["latin"],
-  variable: "--font-display",
-  weight: ["500", "600", "700", "800"],
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
@@ -47,7 +34,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html className={`${sans.variable} ${display.variable}`} lang="ru">
+    <html lang="ru">
       <body>
         <div className="site-bg" aria-hidden="true" />
         <SiteHeader />

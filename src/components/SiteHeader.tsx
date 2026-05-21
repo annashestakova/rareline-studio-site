@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { brand, navigation } from "@/data/site";
@@ -10,10 +11,18 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Link className="brand" href="/" onClick={() => setOpen(false)}>
-        <span className="brand-badge">RL</span>
+        <span className="brand-badge brand-badge-logo">
+          <Image
+            src="/brand/lunera-mark.png"
+            alt="Lunera logo"
+            fill
+            sizes="44px"
+            className="brand-logo-image"
+          />
+        </span>
         <span className="brand-copy">
           <strong>{brand.shortName}</strong>
-          <small>studio-model · belarus</small>
+          <small>studio · brest · belarus</small>
         </span>
       </Link>
 

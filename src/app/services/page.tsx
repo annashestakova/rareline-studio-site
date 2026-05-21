@@ -5,9 +5,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { nicheFocus, serviceCards } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Услуги",
+  title: "Услуги по разработке сайтов",
   description:
-    "Четыре продуктовые линии Rareline Studio: premium websites, AI-ready сайты, vibe concept и growth support.",
+    "Разработка сайтов в Бресте и по Беларуси: многостраничные сайты под ключ, AI-функции, vibe concept и growth support от Rareline Studio.",
   alternates: { canonical: "/services" },
 };
 
@@ -16,12 +16,12 @@ export default function ServicesPage() {
     <main>
       <PageHero
         eyebrow="Услуги"
-        title="Продукты, которые можно продавать дорого и без лишнего хаоса"
+        title="Разработка сайтов под ключ, которые можно продавать дорого и без хаоса"
         description="Вместо десятков размытых услуг студия продаёт несколько понятных направлений. Так проще удерживать чек, фильтровать клиентов и расти без выгорания."
         aside={
           <>
-            <h3>Логика сайта</h3>
-            <p>Один продукт даёт основной чек. Остальные работают как вход, апселл и повторный доход.</p>
+            <h3>Логика сайта студии</h3>
+            <p>Один продукт даёт основной чек. Остальные работают как вход, апселл и повторный доход после релиза.</p>
           </>
         }
       />
@@ -32,9 +32,9 @@ export default function ServicesPage() {
           title="Как устроена продуктовая модель"
           description="Основной доход не из количества задач, а из пакетов, у которых есть понятная роль в воронке."
         />
-        <div className="card-grid">
+        <div className="feature-grid-four">
           {serviceCards.map((item) => (
-            <article className="story-card" key={item.href}>
+            <article className="story-card glass-panel equal-card" key={item.href}>
               <p className="eyebrow">{item.eyebrow}</p>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
@@ -43,7 +43,7 @@ export default function ServicesPage() {
                   <span key={point}>{point}</span>
                 ))}
               </div>
-              <Link className="button button-soft" href={item.href}>
+              <Link className="button button-soft button-glass" href={item.href}>
                 Читать подробнее
               </Link>
             </article>
@@ -55,11 +55,11 @@ export default function ServicesPage() {
         <SectionHeading
           eyebrow="Ниши"
           title="Где такой сайт будет работать сильнее всего"
-          description="Беларусь-first стратегия лучше работает, когда вы входите в понятные сегменты и говорите на языке их боли."
+          description="Брест-first и Беларусь-first стратегия лучше работает, когда вы входите в понятные сегменты и говорите на языке их боли."
         />
         <div className="niche-grid">
           {nicheFocus.map((item) => (
-            <article className="story-card" key={item.title}>
+            <article className="story-card glass-panel equal-card" key={item.title}>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
             </article>

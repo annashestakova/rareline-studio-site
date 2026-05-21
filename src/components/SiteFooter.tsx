@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { brand, contactChannels, navigation } from "@/data/site";
 
@@ -6,8 +7,21 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-grid">
         <div>
-          <p className="eyebrow">{brand.shortName}</p>
-          <h3>Сайт как revenue-машина, а не просто портфолио.</h3>
+          <div className="footer-brand-row">
+            <span className="footer-brand-mark">
+              <Image
+                src="/brand/lunera-mark.png"
+                alt="Lunera logo"
+                fill
+                sizes="72px"
+                className="footer-brand-image"
+              />
+            </span>
+            <div>
+              <p className="eyebrow">{brand.shortName}</p>
+              <h3>Сайт как revenue-машина, а не просто портфолио.</h3>
+            </div>
+          </div>
           <p>
             Remote-first студия для Беларуси: дорогие сайты, smart-функции,
             vibe concept и growth-поддержка после релиза.
