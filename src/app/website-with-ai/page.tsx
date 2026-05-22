@@ -6,7 +6,7 @@ import { aiFeatures } from "@/data/site";
 export const metadata: Metadata = {
   title: "Website with AI",
   description:
-    "AI-ready слой для коммерческого сайта: smart brief, AI-консультант, калькулятор, подбор решений и автоматизация части общения.",
+    "AI-ready слой для коммерческого сайта: smart brief, AI-консультант, калькулятор, интерактив и автоматизация части общения.",
   alternates: { canonical: "/website-with-ai" },
 };
 
@@ -15,8 +15,8 @@ export default function WebsiteWithAiPage() {
     <main>
       <PageHero
         eyebrow="Апселл"
-        title="Website + AI — когда интерактив должен помогать продаже, а не просто удивлять"
-        description="AI и smart-механики здесь не ради модного слова. Они нужны, чтобы снизить нагрузку на коммуникацию, квалифицировать лид и поднять ценность сайта как продукта."
+        title="Website + AI — когда интерактив помогает заявке, а не просто выглядит модно"
+        description="AI и smart-механики здесь нужны не ради шума, а чтобы снизить нагрузку на коммуникацию, квалифицировать лид и сделать сайт полезнее для бизнеса."
         aside={
           <>
             <p className="eyebrow">Смысл</p>
@@ -30,7 +30,7 @@ export default function WebsiteWithAiPage() {
         <SectionHeading
           eyebrow="Сценарии"
           title="Что реально можно встроить"
-          description="На старте достаточно одного сильного smart-сценария. Этого хватает, чтобы поднять чек и отличиться от обычных студий."
+          description="На старте достаточно одного сильного smart-сценария. Этого хватает, чтобы поднять ценность сайта и показать современный уровень разработки."
         />
         <div className="metrics-grid">
           {aiFeatures.map((item) => (

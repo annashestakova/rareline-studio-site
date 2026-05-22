@@ -22,7 +22,7 @@ export function SiteHeader() {
         </span>
         <span className="brand-copy">
           <strong>{brand.shortName}</strong>
-          <small>studio · brest · belarus</small>
+          <small>web · ai · belarus</small>
         </span>
       </Link>
 

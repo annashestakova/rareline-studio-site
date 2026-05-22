@@ -19,12 +19,12 @@ export function SiteFooter() {
             </span>
             <div>
               <p className="eyebrow">{brand.shortName}</p>
-              <h3>Сайт как revenue-машина, а не просто портфолио.</h3>
+              <h3>Сайт как инструмент заявок, а не просто красивое присутствие.</h3>
             </div>
           </div>
           <p>
-            Remote-first студия для Беларуси: дорогие сайты, smart-функции,
-            vibe concept и growth-поддержка после релиза.
+            Remote-first практика для Беларуси: современные сайты, smart-функции,
+            demo-направления и рост проекта после релиза.
           </p>
         </div>
         <div>
@@ -50,7 +50,7 @@ export function SiteFooter() {
       </div>
       <div className="footer-meta">
         <span>© 2026 {brand.name}</span>
-        <span>1–2 проекта в месяц · remote-first</span>
+        <span>качество, современный стек, remote-first</span>
       </div>
     </footer>
   );

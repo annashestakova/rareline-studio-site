@@ -1,17 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
-import { StrategyAssistant } from "@/components/StrategyAssistant";
 import {
-  aiFeatures,
-  blogPosts,
-  caseStudies,
-  faqs,
   heroStats,
-  nicheFocus,
-  packages,
+  homePriceNote,
+  homeReasons,
+  marketPriceGuides,
   processSteps,
   proofStrip,
+  releaseDirections,
   serviceCards,
 } from "@/data/site";
 
@@ -21,29 +18,38 @@ export default function HomePage() {
       <section className="hero">
         <div className="hero-panel">
           <div className="hero-copy">
-            <p className="eyebrow">разработка сайтов · брест · беларусь</p>
-            <h1>Сайты для бизнеса с дорогим вайбом, стеклянным дизайном и понятной воронкой продаж.</h1>
+            <p className="eyebrow">разработка сайтов · беларусь · web + ai</p>
+            <h1>
+              Современный сайт для бизнеса должен объяснять услугу, вызывать
+              доверие и приводить заявки.
+            </h1>
             <p className="hero-description">
-              Rareline Studio делает сайты под ключ в Бресте и по всей Беларуси:
-              многостраничные сайты, landing page, AI-функции, smart brief,
-              SEO-ready структуру и дизайн, который выглядит как продукт, а не как шаблон.
+              Lunera делает сайты под ключ для Беларуси: лендинги,
+              корпоративные страницы, интерактивные решения и AI-функции там,
+              где они реально помогают продажам, а не просто выглядят модно.
             </p>
             <div className="hero-actions">
               <Link className="button button-signal button-glow" href="/brief">
-                Подобрать формат сайта
+                Подобрать формат проекта
               </Link>
-              <Link className="button button-ghost button-glass" href="/pricing">
-                Посмотреть пакеты
+              <Link className="button button-ghost button-glass" href="/contact">
+                Обсудить задачу
               </Link>
             </div>
             <div className="hero-promise-row">
               <div className="hero-promise-card glass-panel">
-                <strong>Сильный первый экран</strong>
-                <span>Сайт сразу объясняет, чем вы лучше рынка и почему ваш продукт стоит дороже.</span>
+                <strong>Коммерческая логика</strong>
+                <span>
+                  Главная, страницы услуг, офферы и CTA строятся вокруг того,
+                  чтобы человек быстрее понял ценность и оставил заявку.
+                </span>
               </div>
               <div className="hero-promise-card glass-panel">
-                <strong>Меньше рутины</strong>
-                <span>Квиз, brief и smart-маршруты забирают на себя часть общения с клиентом.</span>
+                <strong>Нормальная техническая база</strong>
+                <span>
+                  Next.js, React, TypeScript, адаптив, формы, privacy и
+                  SEO-структура без перегруза и случайных решений.
+                </span>
               </div>
             </div>
             <div className="stat-grid">
@@ -63,7 +69,7 @@ export default function HomePage() {
               <div className="hero-image-shell">
                 <Image
                   src="/hero/hero-main-purple.png"
-                  alt="Фиолетовый концепт баннера студии по разработке сайтов"
+                  alt="Визуальная концепция современного сайта с AI и интерактивом"
                   fill
                   priority
                   sizes="(max-width: 980px) 100vw, 42vw"
@@ -71,48 +77,20 @@ export default function HomePage() {
                 />
               </div>
               <div className="hero-floating-note hero-floating-note-top glass-panel">
-                <span className="note-kicker">visual direction</span>
-                <strong>Фиолетовый banner-first подход</strong>
-                <p>Главный экран задаёт характер, а остальной сайт поддерживает его мягкими стеклянными слоями и светлой пастелью.</p>
+                <span className="note-kicker">релиз</span>
+                <strong>Главная должна продавать с первого экрана</strong>
+                <p>
+                  Человек сразу видит услугу, уровень подачи и понятный
+                  следующий шаг без лишнего шума.
+                </p>
               </div>
               <div className="hero-floating-note hero-floating-note-bottom glass-panel">
-                <span className="note-kicker">sales logic</span>
-                <strong>Сайт фильтрует клиента до разговора</strong>
-                <p>Strategy Assistant, пакетная логика и service pages переводят лид в понятный следующий шаг.</p>
-              </div>
-            </div>
-            <div className="hero-display hero-display-pastel glass-panel">
-              <div className="hero-signal-line">
-                <span>design fragments</span>
-                <span className="hero-signal-pill">glass + glow</span>
-              </div>
-              <div className="hero-fragments-grid">
-                <article className="hero-fragment-card glass-panel">
-                  <div className="hero-fragment-media">
-                    <Image
-                      src="/hero/hero-button-glow.png"
-                      alt="Объёмная неоновая кнопка"
-                      fill
-                      sizes="(max-width: 980px) 100vw, 18vw"
-                      className="hero-fragment-image"
-                    />
-                  </div>
-                  <strong>Кнопка как объект</strong>
-                  <span>CTA может быть частью стиля и ощущения дорогого интерфейса, а не просто прямоугольником с текстом.</span>
-                </article>
-                <article className="hero-fragment-card glass-panel">
-                  <div className="hero-fragment-media hero-fragment-media-outline">
-                    <Image
-                      src="/hero/hero-button-outline.png"
-                      alt="Светящаяся стеклянная кнопка"
-                      fill
-                      sizes="(max-width: 980px) 100vw, 18vw"
-                      className="hero-fragment-image"
-                    />
-                  </div>
-                  <strong>Стеклянные акценты</strong>
-                  <span>Glassmorphism, мягкое свечение и пастельные фоны усиливают премиальное ощущение сайта.</span>
-                </article>
+                <span className="note-kicker">рост</span>
+                <strong>Сайт можно расширять дальше</strong>
+                <p>
+                  Новые услуги, кейсы, статьи и AI-блоки добавляются на чистую
+                  структуру, а не поверх шаблонного хаоса.
+                </p>
               </div>
             </div>
             <div className="signal-band signal-band-pastel glass-panel">
@@ -126,9 +104,9 @@ export default function HomePage() {
 
       <section>
         <SectionHeading
-          eyebrow="Продукты"
-          title="Четыре направления, которые можно продавать дорого и без распыления"
-          description="Главная должна сразу объяснять, что вы не продаёте всё подряд. У каждого направления есть роль: основной чек, апселл, быстрый вход и рост после релиза."
+          eyebrow="Услуги"
+          title="На главной должны быть только те направления, которые можно быстро понять и заказать"
+          description="Без длинного каталога и перегруза. Сначала самые понятные форматы: сайты, AI-функции, интерактивные решения и поддержка брендов."
         />
         <div className="feature-grid-four">
           {serviceCards.map((item) => (
@@ -151,49 +129,12 @@ export default function HomePage() {
 
       <section>
         <SectionHeading
-          eyebrow="Пакеты"
-          title="Пакеты сразу задают рамку бюджета и убирают хаос из переговоров"
-          description="Вместо размытого “напишите и узнаете стоимость” сайт заранее показывает диапазон, формат и следующий шаг."
+          eyebrow="Почему это работает"
+          title="Новый сайт должен выглядеть современно, но решать прежде всего бизнес-задачу"
+          description="Поэтому упор не только на картинку, а на структуру, SEO, техническую базу и доверие к форме заявки."
         />
-        <div className="pricing-grid pricing-grid-four">
-          {packages.map((item) => (
-            <article className={`package-card package-card-${item.accent} equal-card`} key={item.name}>
-              <div>
-                <p className="eyebrow">{item.bestFor}</p>
-                <h3>{item.name}</h3>
-              </div>
-              <p className="price-signal">{item.price}</p>
-              <p>{item.summary}</p>
-              <ul className="checklist">
-                {item.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
-              </ul>
-              <Link className="button button-ghost button-glass" href={item.cta}>
-                Подробнее
-              </Link>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <SectionHeading
-          eyebrow="Assistant"
-          title="Умный бриф, который квалифицирует клиента до первого разговора"
-          description="Это центральная фишка сайта: клиент отвечает на вопросы, получает рекомендацию по пакету и приходит уже с понятной задачей."
-        />
-        <StrategyAssistant compact />
-      </section>
-
-      <section>
-        <SectionHeading
-          eyebrow="Фокус по рынку"
-          title="На старте лучше усиливать Брест и Беларусь, чем сразу распыляться на всё"
-          description="Так у сайта появляются локальные SEO-сигналы, доверие и более понятная коммерческая подача."
-        />
-        <div className="niche-grid">
-          {nicheFocus.map((item) => (
+        <div className="feature-grid-four">
+          {homeReasons.map((item) => (
             <article className="story-card glass-panel equal-card" key={item.title}>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
@@ -204,54 +145,14 @@ export default function HomePage() {
 
       <section>
         <SectionHeading
-          eyebrow="Кейсы"
-          title="Пример наполнения под сайт студии разработки, а не абстрактное портфолио"
-          description="Здесь кейс показывает не только картинку, но и коммерческую задачу: доверие, SEO, рост чека, меньше лишних сообщений и лучший путь к заявке."
-        />
-        <div className="case-grid">
-          {caseStudies.map((item) => (
-            <article className="case-card glass-panel equal-card" key={item.slug}>
-              <p className="eyebrow">{item.niche}</p>
-              <h3>{item.title}</h3>
-              <p><span className="caption-strong">Проблема:</span> {item.challenge}</p>
-              <p><span className="caption-strong">Решение:</span> {item.solution}</p>
-              <p><span className="caption-strong">Эффект:</span> {item.result}</p>
-              <div className="case-stack">
-                {item.stack.map((stackItem) => (
-                  <span key={stackItem}>{stackItem}</span>
-                ))}
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <SectionHeading
-          eyebrow="AI и smart-layer"
-          title="Вайбкодинг продаётся не словом, а пользой для бизнеса"
-          description="На сайте это подаётся как premium-функция, которая усиливает чек, снижает нагрузку на общение и делает продукт современнее."
+          eyebrow="Направления"
+          title="Главная может продавать и готовые кейсы, и новые сильные форматы"
+          description="Это даёт ощущение живого бизнеса: у вас есть и реальные проекты, и понятные направления, которые уже готовы к запуску."
         />
         <div className="feature-grid-four">
-          {aiFeatures.map((feature) => (
-            <article className="story-card glass-panel equal-card" key={feature}>
-              <h3>{feature}</h3>
-              <p>Используется только там, где помогает воронке, доверию и экономии времени.</p>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section>
-        <SectionHeading
-          eyebrow="Процесс"
-          title="Меньше суеты. Больше структуры, фильтров и контроля над чеком."
-          description="Процесс выстроен так, чтобы не превращать проект в бесконечную переписку и хаос без рамок."
-        />
-        <div className="feature-grid-four process-grid-four">
-          {processSteps.map((item) => (
-            <article className="timeline-card glass-panel equal-card" key={item.step}>
-              <p className="eyebrow">{item.step}</p>
+          {releaseDirections.map((item) => (
+            <article className="story-card glass-panel equal-card" key={item.title}>
+              <p className="eyebrow">{item.label}</p>
               <h3>{item.title}</h3>
               <p>{item.text}</p>
             </article>
@@ -261,44 +162,72 @@ export default function HomePage() {
 
       <section>
         <SectionHeading
-          eyebrow="FAQ"
-          title="Ответы на вопросы, которые обычно съедают время у разработчика"
-          description="Сайт заранее снимает часть типичных возражений, чтобы вы не объясняли одно и то же в каждом диалоге."
+          eyebrow="Ориентир по бюджету"
+          title="По рынку Беларуси лучше сразу давать честный ценовой ориентир"
+          description="Не все проекты укладываются в шаблонный пакет, но у посетителя должен быть стартовый диапазон, чтобы не гадать по цене."
         />
-        <div className="card-grid">
-          {faqs.map((item) => (
-            <article className="story-card glass-panel equal-card" key={item.q}>
-              <h3>{item.q}</h3>
-              <p>{item.a}</p>
+        <div className="pricing-grid pricing-grid-three">
+          {marketPriceGuides.map((item) => (
+            <article className="package-card glass-panel equal-card market-card" key={item.title}>
+              <p className="eyebrow">рынок беларуси</p>
+              <h3>{item.title}</h3>
+              <p className="price-signal">{item.price}</p>
+              <p>{item.timeline}</p>
+              <p>{item.text}</p>
             </article>
           ))}
+        </div>
+        <div className="market-note glass-panel">
+          <p>{homePriceNote}</p>
+          <div className="hero-actions market-note-actions">
+            <Link className="button button-ghost button-glass" href="/pricing">
+              Посмотреть услуги подробнее
+            </Link>
+            <Link className="button button-signal button-glow" href="/brief">
+              Заполнить короткий бриф
+            </Link>
+          </div>
         </div>
       </section>
 
       <section>
         <SectionHeading
-          eyebrow="Блог"
-          title="SEO-контент под разработку сайтов в Бресте и по Беларуси"
-          description="Темы для блога привязаны к деньгам: цене, структуре, AI, SEO и продажам через сайт."
+          eyebrow="Процесс"
+          title="Чем проще путь клиента, тем легче перейти от интереса к заявке"
+          description="На главной достаточно коротко показать, как начинается работа: без лишних шагов, длинных регламентов и сложных схем."
         />
-        <div className="feature-grid-four blog-grid-four">
-          {blogPosts.slice(0, 4).map((post) => (
-            <article className="blog-card glass-panel equal-card" key={post.slug}>
-              <p className="eyebrow">{post.tag}</p>
-              <h3>{post.title}</h3>
-              <p>{post.excerpt}</p>
+        <div className="feature-grid-four process-grid-three">
+          {processSteps.map((item) => (
+            <article className="timeline-card glass-panel equal-card" key={item.step}>
+              <p className="eyebrow">{item.step}</p>
+              <h3>{item.title}</h3>
+              <p>{item.text}</p>
             </article>
           ))}
+          <article className="timeline-card glass-panel equal-card process-anchor">
+            <p className="eyebrow">04</p>
+            <h3>Понятный следующий шаг</h3>
+            <p>
+              После просмотра главной у человека уже должен быть очевидный
+              выбор: оставить заявку, открыть бриф или обсудить проект.
+            </p>
+            <Link className="button button-glass" href="/contact">
+              Перейти к контакту
+            </Link>
+          </article>
         </div>
       </section>
 
       <section>
         <div className="page-cta glass-hero-stage">
           <p className="eyebrow">Следующий шаг</p>
-          <h2>Если хотите вытягивать из сайта больше денег, он должен сам фильтровать, объяснять и продавать.</h2>
+          <h2>
+            Если проекту нужен не просто красивый экран, а рабочий сайт под
+            заявки, это можно собрать без перегруза и хаоса.
+          </h2>
           <p className="hero-description">
-            Начните с Strategy Assistant: он соберёт задачу, определит пакет и
-            сэкономит десятки лишних сообщений ещё до первого контакта.
+            Начните с короткого брифа или напишите по проекту. Дальше уже можно
+            быстро определить формат сайта, сроки и диапазон бюджета.
           </p>
           <div className="hero-actions">
             <Link className="button button-signal button-glow" href="/brief">

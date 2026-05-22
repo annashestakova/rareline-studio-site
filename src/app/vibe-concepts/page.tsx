@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 export const metadata: Metadata = {
   title: "Vibe concepts",
   description:
-    "Vibe Concept от Rareline Studio: быстрый платный концепт-спринт для тех, кто хочет протестировать направление до большого запуска.",
+    "Vibe Concept от Lunera: быстрый платный концепт-спринт для проверки направления, invite page или будущего сайта до большого запуска.",
   alternates: { canonical: "/vibe-concepts" },
 };
 
@@ -22,13 +22,13 @@ export default function VibeConceptsPage() {
     <main>
       <PageHero
         eyebrow="Быстрый вход"
-        title="Vibe Concept — платный способ проверить идею до большого бюджета"
-        description="Если клиент ещё не готов сразу заходить в полноценный сайт, ему не нужен бесплатный хаос. Ему нужен быстрый, оплачиваемый и сильный concept sprint."
+        title="Vibe Concept — быстрый способ проверить идею, направление или invite page до большого бюджета"
+        description="Если клиент ещё не готов сразу заходить в полноценный сайт, ему нужен не бесплатный хаос, а быстрый, оплачиваемый и понятный concept sprint."
         aside={
           <>
             <p className="eyebrow">Формат</p>
             <h3>3–5 дней на понятный результат</h3>
-            <p>Этот продукт полезен и как входной оффер, и как proof, что у проекта может быть более высокий уровень визуала и логики.</p>
+            <p>Такой формат полезен и как входной оффер, и как proof, что у проекта может быть более высокий уровень визуала, UX и логики.</p>
           </>
         }
       />

@@ -7,7 +7,7 @@ import { contactChannels, packages } from "@/data/site";
 export const metadata: Metadata = {
   title: "Контакт",
   description:
-    "Связаться с Rareline Studio: разработка сайтов в Бресте и по Беларуси, remote-first формат, редкие созвоны и фильтрация через Strategy Assistant.",
+    "Связаться с Lunera: разработка сайтов по Беларуси, remote-first формат, AI-бриф и понятный путь к заявке без лишних созвонов.",
   alternates: { canonical: "/contact" },
 };
 
@@ -16,8 +16,8 @@ export default function ContactPage() {
     <main>
       <PageHero
         eyebrow="Контакт"
-        title="Лучше всего сюда доходят уже тёплые лиды после Strategy Assistant"
-        description="Базовый сценарий: пройти ассистент, понять пакет, а потом написать уже с готовым summary. Так экономится время и с вашей стороны, и со стороны клиента."
+        title="Лучше всего сюда приходить уже с понятной задачей, а не с пустого листа"
+        description="Базовый сценарий простой: пройти ассистент, понять формат сайта, собрать вводные и потом написать уже по делу. Так экономится время и вам, и клиенту."
         aside={
           <>
             <p className="eyebrow">Контакты</p>
@@ -31,8 +31,8 @@ export default function ContactPage() {
       <section>
         <SectionHeading
           eyebrow="Как зайти в работу"
-          title="Сначала отбор, потом предметный разговор"
-          description="Сайт должен приводить не просто сообщения, а уже более понятные запросы с бюджетным диапазоном и ожиданиями."
+          title="Сначала структура, потом предметный разговор"
+          description="Сайт должен приводить не просто сообщения, а понятные запросы с задачей, ожиданиями и примерным диапазоном бюджета."
         />
         <div className="contact-grid">
           <article className="contact-card glass-panel equal-card">
@@ -61,7 +61,7 @@ export default function ContactPage() {
         <SectionHeading
           eyebrow="Подходит лучше всего"
           title="С какими запросами стоит приходить"
-          description="Так сайт дополнительно фильтрует нецелевые проекты и оставляет только те, где возможен адекватный чек и хороший результат."
+          description="Такой формат особенно полезен там, где бизнесу нужен современный сайт, понятная воронка и заметный рост доверия."
         />
         <div className="pricing-grid pricing-grid-four">
           {packages.map((item) => (

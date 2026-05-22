@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { blogPosts } from "@/data/site";
@@ -6,7 +7,7 @@ import { blogPosts } from "@/data/site";
 export const metadata: Metadata = {
   title: "Блог",
   description:
-    "Коммерческий блог Rareline Studio про сайты для бизнеса в Беларуси: цена, структура, SEO, AI-функции и способы продавать через сайт с меньшим количеством созвонов.",
+    "Коммерческий блог Lunera про сайты для бизнеса в Беларуси: цена, заявки, SEO, AI-функции, UX и рост через сайт.",
   alternates: { canonical: "/blog" },
 };
 
@@ -15,23 +16,23 @@ export default function BlogPage() {
     <main>
       <PageHero
         eyebrow="Блог"
-        title="Контент, который притягивает не просто трафик, а более тёплые заявки"
-        description="В блоге нет общих рассуждений ради объёма. Каждая тема должна помогать будущему клиенту понять цену, формат и смысл сильного сайта."
+        title="Контент, который приводит не просто трафик, а более тёплые обращения"
+        description="Каждая статья отвечает на коммерческий вопрос клиента: сколько стоит сайт, как он приводит заявки, нужен ли AI и какие страницы реально работают."
       />
 
       <section>
         <SectionHeading
           eyebrow="Темы"
-          title="Что публиковать в первую очередь"
-          description="Эти статьи полезны и для SEO по Беларуси, и для подогрева клиента перед брифом."
+          title="Что уже можно читать и индексировать"
+          description="Это стартовая SEO-база под запросы бизнеса по Беларуси: стоимость, позиционирование, заявки, AI и структура сайта."
         />
         <div className="blog-grid">
           {blogPosts.map((post) => (
-            <article className="blog-card" key={post.slug}>
+            <Link className="blog-card" href={`/blog/${post.slug}`} key={post.slug}>
               <p className="eyebrow">{post.tag}</p>
               <h3>{post.title}</h3>
               <p>{post.excerpt}</p>
-            </article>
+            </Link>
           ))}
         </div>
       </section>

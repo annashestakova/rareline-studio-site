@@ -128,7 +128,7 @@ export function StrategyAssistant({ compact = false }: StrategyAssistantProps) {
     <div className={`assistant-card${compact ? " assistant-card-compact" : ""}`}>
       <div className="assistant-topline">
         <p className="eyebrow">Strategy Assistant</p>
-        <span>{completed ? "summary ready" : `${currentIndex + 1}/${assistantQuestions.length}`}</span>
+        <span>{completed ? "результат готов" : `${currentIndex + 1}/${assistantQuestions.length}`}</span>
       </div>
 
       {!completed && activeQuestion ? (
@@ -165,7 +165,7 @@ export function StrategyAssistant({ compact = false }: StrategyAssistantProps) {
           </div>
           <div className="assistant-actions">
             <button className="button button-primary" type="button" onClick={handleCopy}>
-              {copyState === "done" ? "Summary copied" : "Скопировать summary"}
+              {copyState === "done" ? "Результат скопирован" : "Скопировать результат"}
             </button>
             <Link className="button button-ghost" href="/contact">
               Перейти к контакту

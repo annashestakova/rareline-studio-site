@@ -7,7 +7,7 @@ import { packages, pricingMatrix } from "@/data/site";
 export const metadata: Metadata = {
   title: "Пакеты и цены",
   description:
-    "Структура пакетов Rareline Studio: Start, Growth, Flagship и Vibe Concept. Диапазоны бюджета, логика выбора и рамка для сильных проектов.",
+    "Пакеты Lunera: Start, Growth, Flagship и Vibe Concept. Диапазоны бюджета, логика выбора и стартовые рамки для сильного сайта.",
   alternates: { canonical: "/pricing" },
 };
 

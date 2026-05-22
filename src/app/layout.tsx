@@ -7,7 +7,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(brand.siteUrl),
   title: {
-    default: `${brand.name} — дорогие сайты и AI-ready решения`,
+    default: `${brand.name} — современные сайты, AI и заявки для бизнеса`,
     template: `%s · ${brand.name}`,
   },
   description: brand.description,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     canonical: brand.siteUrl,
   },
   openGraph: {
-    title: `${brand.name} — дорогие сайты и AI-ready решения`,
+    title: `${brand.name} — современные сайты, AI и заявки для бизнеса`,
     description: brand.description,
     siteName: brand.name,
     url: brand.siteUrl,

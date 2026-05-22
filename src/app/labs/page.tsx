@@ -4,9 +4,9 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { labs } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Labs",
+  title: "Демо AI",
   description:
-    "Лаборатория Rareline Studio: smart-сценарии, product-style motion и механики, которые усиливают дорогие сайты и автоматизируют часть общения.",
+    "Демо AI и интерактив Lunera: smart-сценарии, product-style motion и механики, которые можно тестировать прямо на сайте.",
   alternates: { canonical: "/labs" },
 };
 
@@ -14,16 +14,16 @@ export default function LabsPage() {
   return (
     <main>
       <PageHero
-        eyebrow="Labs"
-        title="Здесь живут фишки, которые отличают студию от обычной разработки"
-        description="Labs показывает, что вы умеете не только собирать страницы, но и проектировать более умные, интерактивные и коммерчески полезные сценарии."
+        eyebrow="Демо AI"
+        title="Здесь живут сценарии, которые можно показывать и тестировать прямо на сайте"
+        description="Раздел нужен, чтобы посетитель видел не только страницы, но и реальную работу интерактива, AI-помощников и умных маршрутов."
       />
 
       <section>
         <SectionHeading
           eyebrow="Эксперименты"
-          title="Что можно наращивать как конкурентное преимущество"
-          description="На старте достаточно нескольких сильных демо-механик, которые демонстрируют уровень мышления и будущих апселлов."
+          title="Что можно показывать как сильное отличие"
+          description="На старте достаточно нескольких demo-механик, которые сразу показывают уровень мышления, UX и технической реализации."
         />
         <div className="lab-grid">
           {labs.map((item) => (

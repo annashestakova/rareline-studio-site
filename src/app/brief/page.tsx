@@ -5,7 +5,7 @@ import { StrategyAssistant } from "@/components/StrategyAssistant";
 export const metadata: Metadata = {
   title: "Strategy Assistant",
   description:
-    "Smart brief Rareline Studio: выбрать формат сайта, определить бюджетный диапазон и получить следующий шаг без лишнего разговора.",
+    "Smart brief Lunera: выбрать формат сайта, определить бюджетный диапазон и получить следующий шаг без лишней переписки.",
   alternates: { canonical: "/brief" },
 };
 
